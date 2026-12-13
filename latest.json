@@ -64,13 +64,13 @@
     "quick_stats": {
       "total_training_hours": 0.0,
       "total_training_formatted": "0s",
-      "total_activities": 7,
+      "total_activities": 10,
       "total_tss": 0
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-13T06:56:45.045244",
+    "last_updated": "2026-12-13T22:27:42.484020",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.111"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 0.1
+        "value": -14.8
       }
     },
     "signal_summary": {
@@ -164,11 +164,11 @@
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
     "total_duration_decimal_hours": 0.0,
-    "total_activities": 7,
+    "total_activities": 10,
     "by_activity_type": {
       "Unknown": {
         "duration_decimal_hours": 0.0,
-        "count": 7,
+        "count": 10,
         "tss": 0,
         "distance_km": 0.0,
         "display": {
@@ -182,18 +182,18 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 76.26,
-      "atl": 76.13,
-      "tsb": 0.13,
-      "ramp_rate": 0.44,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 79.46,
+      "atl": 94.24,
+      "tsb": -14.78,
+      "ramp_rate": 0.91,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 305.8,
       "w_prime": 25986,
       "w_prime_kj": 26.0,
       "p_max": 1263,
-      "vo2max": null,
+      "vo2max": 63.0,
       "sports": {
         "cycling": {
           "lthr": 178,
@@ -251,7 +251,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 60,
+      "steps": 12709,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -573,9 +573,9 @@
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 0,
           "race_proximity": null,
-          "next_week_load": 2.29,
+          "next_week_load": 8.1,
           "plan_coverage_current_week": 0.22,
-          "plan_coverage_next_week": 0.33
+          "plan_coverage_next_week": 0.89
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -607,13 +607,13 @@
     "w_prime_kj": 26.0,
     "p_max": 1263,
     "power_model_source": "wellness.sportInfo",
-    "vo2max": null,
-    "calculation_timestamp": "2026-12-13T06:56:45.044366",
+    "vo2max": 63.0,
+    "calculation_timestamp": "2026-12-13T22:27:42.483138",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 7,
-      "activities_28d": 35,
+      "activities_7d": 10,
+      "activities_28d": 38,
       "planned_workouts_7d": 8,
       "ftp_history_days": {
         "indoor": 227,
@@ -622,6 +622,156 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "21335099443",
+      "date": "2026-12-13T18:13:40",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
+    {
+      "id": "21328802081",
+      "date": "2026-12-13T09:52:26",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
+    {
+      "id": "21327920166",
+      "date": "2026-12-13T08:59:39",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "21321812321",
       "date": "2026-12-12T16:10:20",
@@ -3000,7 +3150,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2582,
+      "steps": 2676,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3025,7 +3175,7 @@
       "sleep_score": 79.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
-      "vo2max": null,
+      "vo2max": 63.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -3042,7 +3192,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 60,
+      "steps": 12709,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3081,21 +3231,21 @@
       "description": "- 2h 59%"
     },
     {
-      "id": 153167445,
-      "date": "2026-12-15",
-      "name": "ZWIFT Racing League",
+      "id": 168299117,
+      "date": "2026-12-14",
+      "name": "LIT 2,5h",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 72,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
+      "planned_tss": 90,
+      "duration_hours": 2.5,
+      "duration_formatted": "2h30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "-1h 85%"
+      "description": "- 2h30m 60%"
     },
     {
       "id": 167751272,
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "name": "3x12' Trh",
       "type": "WORKOUT",
       "sport_type": "Ride",
@@ -3106,6 +3256,32 @@
       "has_terrain": false,
       "indoor": true,
       "description": "- 15m 60%\n- 1m 70%\n- 1m 60%\n- 1m 80%\n- 1m 60%\n- 1m 90%\n- 3m 60%\n- 3m 100%\n- 1m 60%\n- 2m 60%\n\n4x\n- 20s 110%\n- 40s 60%\n\n- 5m 58%\n\n5x \n- 10m 260W\n- 5m 55%\n\n-10m 60%"
+    },
+    {
+      "id": 168300834,
+      "date": "2026-12-16",
+      "name": "LIT 90'",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 52,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "- 90m 59%"
+    },
+    {
+      "id": 168306705,
+      "date": "2026-12-16",
+      "name": "Easy run",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 58,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "- 60m 6:00-6:30 Pace"
     },
     {
       "id": 154537436,
@@ -3121,30 +3297,45 @@
       "description": ""
     },
     {
-      "id": 153167447,
-      "date": "2026-12-22",
-      "name": "ZWIFT Racing League",
+      "id": 168299696,
+      "date": "2026-12-18",
+      "name": "3x12' Trh",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 72,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
-      "workout_summary": null,
+      "planned_tss": 126,
+      "duration_hours": 2.05,
+      "duration_formatted": "2h3m",
+      "workout_summary": "15m @172W | 1m @200W | 1m @172W | 1m @229W | 1m @172W | 1m @258W | 3m @172W | 3m @287W | 1m @172W | 2m @172W | 4\u00d720s @315W / 40s rec | 5m @166W | 5\u00d710m @260W / 5m rec | 10m @172W",
       "has_terrain": false,
-      "description_preview": "-1h 85%"
+      "indoor": true,
+      "description": "- 15m 60%\n- 1m 70%\n- 1m 60%\n- 1m 80%\n- 1m 60%\n- 1m 90%\n- 3m 60%\n- 3m 100%\n- 1m 60%\n- 2m 60%\n\n4x\n- 20s 110%\n- 40s 60%\n\n- 5m 58%\n\n5x \n- 10m 260W\n- 5m 55%\n\n-10m 60%"
     },
     {
-      "id": 153167449,
-      "date": "2026-12-29",
-      "name": "ZWIFT Racing League",
+      "id": 168299609,
+      "date": "2026-12-19",
+      "name": "MFO work",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 72,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
+      "planned_tss": 103,
+      "duration_hours": 2.5,
+      "duration_formatted": "2h30m",
+      "workout_summary": "5m @172W | 2m @186W | 30s @172W | 2m @200W | 30s @172W | 4m @166W | 3\u00d76m @195W / 2m rec | 10m @172W | 3\u00d76m @195W / 2m rec | 10m @172W | 3\u00d76m @195W / 2m rec | 10m @172W | 3\u00d76m @195W / 2m rec | 10m @172W",
+      "has_terrain": false,
+      "indoor": true,
+      "description": "- 5m 60%\n- 2m 65%\n- 30s 60%\n- 2m 70%\n- 30s 60%\n- 4m 58%\n\n\n3x\n-6m 68%\n-2m 60%\n\n- 10m 60%\n\n3x\n-6m 68%\n-2m 60%\n\n- 10m 60%\n\n3x\n-6m 68%\n-2m 60%\n\n- 10m 60%\n\n3x\n-6m 68%\n-2m 60%\n\n- 10m 60%"
+    },
+    {
+      "id": 168299542,
+      "date": "2026-12-20",
+      "name": "LIT 4h",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 144,
+      "duration_hours": 4.0,
+      "duration_formatted": "4h",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "-1h 85%"
+      "description": "- 4h 60%"
     },
     {
       "id": 162472362,
@@ -3235,18 +3426,18 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 13,
-    "success": 8,
-    "patternA": 8,
+    "attempted": 16,
+    "success": 10,
+    "patternA": 10,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 5
+    "bail_no_match": 6
   },
   "weekly_summary": {
     "total_training_hours": 0.0,
     "total_training_formatted": "0s",
     "total_tss": 0,
-    "activities_count": 7,
+    "activities_count": 10,
     "avg_hrv": 77.0,
     "avg_resting_hr": 51.0
   },
