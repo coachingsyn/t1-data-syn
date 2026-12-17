@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-17T15:21:43.410675",
+    "last_updated": "2026-12-17T19:49:59.590909",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.111"
@@ -251,7 +251,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 106,
+      "steps": 2515,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -608,7 +608,7 @@
     "p_max": 1263,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-17T15:21:43.410029",
+    "calculation_timestamp": "2026-12-17T19:49:59.589682",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -2959,7 +2959,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 106,
+      "steps": 2515,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2983,19 +2983,6 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": ""
-    },
-    {
-      "id": 168306705,
-      "date": "2026-12-18",
-      "name": "Easy run",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 58,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
-      "workout_summary": null,
-      "has_terrain": false,
-      "description": "- 60m 6:00-6:30 Pace"
     },
     {
       "id": 169230377,
@@ -3024,6 +3011,19 @@
       "has_terrain": false,
       "indoor": true,
       "description": "- 5m 60%\n- 2m 65%\n- 30s 60%\n- 2m 70%\n- 30s 60%\n- 4m 58%\n\n\n3x\n-6m 68%\n-2m 60%\n\n- 10m 60%\n\n3x\n-6m 68%\n-2m 60%\n\n- 10m 60%\n\n3x\n-6m 68%\n-2m 60%\n\n- 10m 60%\n\n3x\n-6m 68%\n-2m 60%\n\n- 10m 60%"
+    },
+    {
+      "id": 168306705,
+      "date": "2026-12-19",
+      "name": "Easy run",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 58,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "- 60m 6:00-6:30 Pace"
     },
     {
       "id": 169999047,
