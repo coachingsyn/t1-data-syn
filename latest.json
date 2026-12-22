@@ -64,13 +64,13 @@
     "quick_stats": {
       "total_training_hours": 1.95,
       "total_training_formatted": "1h57m",
-      "total_activities": 5,
+      "total_activities": 7,
       "total_tss": 61
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T10:46:16.225455",
+    "last_updated": "2026-12-22T17:45:34.993611",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.111"
@@ -170,7 +170,7 @@
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
     "total_duration_decimal_hours": 1.95,
-    "total_activities": 5,
+    "total_activities": 7,
     "by_activity_type": {
       "Ride": {
         "duration_decimal_hours": 1.95,
@@ -186,7 +186,7 @@
       },
       "Unknown": {
         "duration_decimal_hours": 0.0,
-        "count": 4,
+        "count": 6,
         "tss": 0,
         "distance_km": 0.0,
         "display": {
@@ -200,11 +200,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 74.71,
-      "atl": 62.72,
-      "tsb": 11.99,
-      "ramp_rate": -3.1,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 78.92,
+      "atl": 86.55,
+      "tsb": -7.63,
+      "ramp_rate": -1.1,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 304.5,
@@ -269,7 +269,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4218,
+      "steps": 10211,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -609,13 +609,13 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 36.72,
-          "hard_sessions_planned": 4,
+          "planned_tss_delta": 46.93,
+          "hard_sessions_planned": 6,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 4,
+          "current_week_hard_days_total": 6,
           "race_proximity": null,
           "next_week_load": 26.31,
-          "plan_coverage_current_week": 0.67,
+          "plan_coverage_current_week": 0.89,
           "plan_coverage_next_week": 0.56
         },
         "data_quality": "good",
@@ -649,12 +649,12 @@
     "p_max": 1258,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-22T10:46:16.224594",
+    "calculation_timestamp": "2026-12-22T17:45:34.992416",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 5,
-      "activities_28d": 36,
+      "activities_7d": 7,
+      "activities_28d": 38,
       "planned_workouts_7d": 8,
       "ftp_history_days": {
         "indoor": 236,
@@ -663,6 +663,106 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "21433394809",
+      "date": "2026-12-22T15:06:07",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
+    {
+      "id": "21432080295",
+      "date": "2026-12-22T14:55:42",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "21412952452",
       "date": "2026-12-20T17:15:31",
@@ -2841,7 +2941,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4218,
+      "steps": 10211,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2853,20 +2953,6 @@
     }
   ],
   "planned_workouts": [
-    {
-      "id": 168806607,
-      "date": "2026-12-22",
-      "name": "3x12' Trh",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 126,
-      "duration_hours": 2.05,
-      "duration_formatted": "2h3m",
-      "workout_summary": "15m @172W | 1m @200W | 1m @172W | 1m @229W | 1m @172W | 1m @258W | 3m @172W | 3m @287W | 1m @172W | 2m @172W | 4\u00d720s @315W / 40s rec | 5m @166W | 5\u00d710m @260W / 5m rec | 10m @172W",
-      "has_terrain": false,
-      "indoor": true,
-      "description": "- 15m 60%\n- 1m 70%\n- 1m 60%\n- 1m 80%\n- 1m 60%\n- 1m 90%\n- 3m 60%\n- 3m 100%\n- 1m 60%\n- 2m 60%\n\n4x\n- 20s 110%\n- 40s 60%\n\n- 5m 58%\n\n5x \n- 10m 260W\n- 5m 55%\n\n-10m 60%"
-    },
     {
       "id": 168806634,
       "date": "2026-12-22",
@@ -2880,6 +2966,20 @@
       "has_terrain": false,
       "indoor": true,
       "description": "-5m 60%\n\n8x\n-6m 70%\n-2m 58%"
+    },
+    {
+      "id": 172386137,
+      "date": "2026-12-22",
+      "name": "5x10' Trh2",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 126,
+      "duration_hours": 2.13,
+      "duration_formatted": "2h8m",
+      "workout_summary": "15m @172W | 1m @200W | 1m @172W | 1m @229W | 1m @172W | 1m @258W | 3m @172W | 3m @258W | 1m @172W | 2m @172W | 4\u00d720s @315W / 40s rec | 10m @166W | 5\u00d710m @260W / 5m rec | 10m @157W",
+      "has_terrain": false,
+      "indoor": true,
+      "description": "- 15m 60%\n- 1m 70%\n- 1m 60%\n- 1m 80%\n- 1m 60%\n- 1m 90%\n- 3m 60%\n- 3m 90%\n- 1m 60%\n- 2m 60%\n\n4x\n- 20s 110%\n- 40s 60%\n\n- 10m 58%\n\n5x \n- 10m 260W\n- 5m 55%\n\n-10m 55%"
     },
     {
       "id": 168806725,
@@ -2913,13 +3013,41 @@
       "name": "3x12' Trh",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 126,
-      "duration_hours": 2.05,
-      "duration_formatted": "2h3m",
-      "workout_summary": "15m @172W | 1m @200W | 1m @172W | 1m @229W | 1m @172W | 1m @258W | 3m @172W | 3m @287W | 1m @172W | 2m @172W | 4\u00d720s @315W / 40s rec | 5m @166W | 5\u00d710m @260W / 5m rec | 10m @172W",
+      "planned_tss": 106,
+      "duration_hours": 1.7,
+      "duration_formatted": "1h42m",
+      "workout_summary": "15m @172W | 1m @200W | 1m @172W | 1m @229W | 1m @172W | 1m @258W | 3m @172W | 3m @287W | 1m @172W | 2m @172W | 4\u00d720s @315W / 40s rec | 5m @166W | 3\u00d712m @270W / 6m rec | 10m @172W",
       "has_terrain": false,
       "indoor": true,
-      "description": "- 15m 60%\n- 1m 70%\n- 1m 60%\n- 1m 80%\n- 1m 60%\n- 1m 90%\n- 3m 60%\n- 3m 100%\n- 1m 60%\n- 2m 60%\n\n4x\n- 20s 110%\n- 40s 60%\n\n- 5m 58%\n\n5x \n- 10m 260W\n- 5m 55%\n\n-10m 60%"
+      "description": "- 15m 60%\n- 1m 70%\n- 1m 60%\n- 1m 80%\n- 1m 60%\n- 1m 90%\n- 3m 60%\n- 3m 100%\n- 1m 60%\n- 2m 60%\n\n4x\n- 20s 110%\n- 40s 60%\n\n- 5m 58%\n\n3x \n- 12m 270W\n- 6m 55%\n\n-10m 60%"
+    },
+    {
+      "id": 172452755,
+      "date": "2026-12-26",
+      "name": "(indoor) Over-Under [10']",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 95,
+      "duration_hours": 1.53,
+      "duration_formatted": "1h32m",
+      "workout_summary": "10m @172W | 1m @200W | 1m @172W | 1m @229W | 1m @172W | 1m @258W | 3m @172W | 3m @272W | 5m @157W | 4\u00d720s @315W / 40s rec | 10m @169W | 4\u00d71m30s @301W / 1m rec | 6m @157W | 4\u00d71m30s @301W / 1m rec | 6m @157W | 4\u00d71m30s @301W / 1m rec | 10m @157W",
+      "has_terrain": false,
+      "indoor": true,
+      "description": "- 10m 60%\n- 1m 70%\n- 1m 60%\n- 1m 80%\n- 1m 60%\n- 1m 90%\n- 3m 60%\n- 3m 95%\n- 5m 55%\n\n4x\n- 20s 110%\n- 40s 60%\n\n- 10m 59%\n\n\n4x\n- 1m30s 105%\n- 1m 75% \n\n- 6m 55%\n\n4x\n- 1m30s 105%\n- 1m 75% \n\n- 6m 55%\n\n4x\n- 1m30s 105%\n- 1m 75% \n\n\n- 10m 55%"
+    },
+    {
+      "id": 172453664,
+      "date": "2026-12-26",
+      "name": "(indoor) Over-Under [10'] +2' lead-in",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 103,
+      "duration_hours": 1.63,
+      "duration_formatted": "1h38m",
+      "workout_summary": "10m @172W | 1m @200W | 1m @172W | 1m @229W | 1m @172W | 1m @258W | 3m @172W | 3m @272W | 5m @157W | 4\u00d720s @315W / 40s rec | 10m @169W | 2m @258W | 4\u00d71m30s @301W / 1m rec | 6m @157W | 2m @258W | 4\u00d71m30s @301W / 1m rec | 6m @157W | 2m @258W | 4\u00d71m30s @301W / 1m rec | 10m @157W",
+      "has_terrain": false,
+      "indoor": true,
+      "description": "- 10m 60%\n- 1m 70%\n- 1m 60%\n- 1m 80%\n- 1m 60%\n- 1m 90%\n- 3m 60%\n- 3m 95%\n- 5m 55%\n\n4x\n- 20s 110%\n- 40s 60%\n\n- 10m 59%\n\n-2m 90%\n\n4x\n- 1m30s 105%\n- 1m 75% \n\n- 6m 55%\n\n-2m 90%\n\n4x\n- 1m30s 105%\n- 1m 75% \n\n- 6m 55%\n\n-2m 90%\n\n4x\n- 1m30s 105%\n- 1m 75% \n\n\n- 10m 55%"
     },
     {
       "id": 168807021,
@@ -3089,9 +3217,9 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 18,
-    "success": 14,
-    "patternA": 14,
+    "attempted": 20,
+    "success": 16,
+    "patternA": 16,
     "patternB": 0,
     "bail_no_workout_doc": 0,
     "bail_no_match": 4
@@ -3100,7 +3228,7 @@
     "total_training_hours": 1.95,
     "total_training_formatted": "1h57m",
     "total_tss": 61,
-    "activities_count": 5,
+    "activities_count": 7,
     "avg_hrv": 78.4,
     "avg_resting_hr": 49.3
   },
