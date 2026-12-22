@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T03:40:55.595636",
+    "last_updated": "2026-12-22T10:46:16.225455",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.111"
@@ -116,10 +116,10 @@
     "priority": 1,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 76.5,
-        "delta_pct": null
+        "status": "green",
+        "value": 90.0,
+        "baseline_7d": 78.4,
+        "delta_pct": 14.8
       },
       "rhr": {
         "status": "green",
@@ -128,25 +128,25 @@
         "delta_bpm": 0.7
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 7.78,
+        "quality": 2
       },
       "acwr": {
         "status": "red",
         "value": 2.12
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 0.9
+        "status": "green",
+        "value": 1.13,
+        "value_yesterday": 0.88
       }
     },
     "signal_summary": {
-      "green": 1,
+      "green": 4,
       "amber": 0,
       "red": 1,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Base",
@@ -248,11 +248,11 @@
         }
       },
       "resting_hr": 50,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "hrv": 90.0,
+      "sleep_quality": 2,
+      "sleep_hours": 7.78,
+      "sleep_formatted": "7h47m",
+      "sleep_score": 88.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -269,7 +269,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 18,
+      "steps": 4218,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -281,13 +281,13 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 0.9,
-    "hrv_baseline_7d": 76.5,
+    "recovery_index": 1.13,
+    "recovery_index_yesterday": 0.88,
+    "hrv_baseline_7d": 78.4,
     "rhr_baseline_7d": 49.3,
-    "hrv_baseline_28d": 78.7,
+    "hrv_baseline_28d": 79.1,
     "rhr_baseline_28d": 50.4,
-    "latest_hrv": null,
+    "latest_hrv": 90.0,
     "latest_rhr": 50,
     "acwr": 2.12,
     "acwr_interpretation": "danger",
@@ -300,7 +300,7 @@
     "multi_sport_detected": false,
     "strain": 23.0,
     "stress_tolerance": 0.6,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 0.5,
     "tss_7d_total": 61.0,
     "tss_28d_total": 115.0,
     "zone_distribution_7d": {
@@ -649,9 +649,9 @@
     "p_max": 1258,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-22T03:40:55.594749",
+    "calculation_timestamp": "2026-12-22T10:46:16.224594",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 5,
       "activities_28d": 36,
@@ -2816,12 +2816,12 @@
         "weight": null
       },
       "resting_hr": 50,
-      "hrv_rmssd": null,
+      "hrv_rmssd": 90.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 7.78,
+      "sleep_formatted": "7h47m",
+      "sleep_quality": 2,
+      "sleep_score": 88.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -2841,7 +2841,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 18,
+      "steps": 4218,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3101,7 +3101,7 @@
     "total_training_formatted": "1h57m",
     "total_tss": 61,
     "activities_count": 5,
-    "avg_hrv": 76.5,
+    "avg_hrv": 78.4,
     "avg_resting_hr": 49.3
   },
   "race_calendar": {
