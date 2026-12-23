@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:17:25.744182",
+  "generated_at": "2026-12-23T16:45:53.272368",
   "version": "3.111",
   "script_hash": "49e2ac6177f3",
   "scan_hours": 72,
@@ -23,6 +23,27 @@
           "zone": 2,
           "training_load": 61.36515,
           "decoupling": 1.6678813
+        }
+      ]
+    },
+    {
+      "activity_id": "i226827530",
+      "date": "2026-12-23",
+      "type": "Ride",
+      "name": "Fresh air \ud83c\udf2b\ufe0f",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 9918,
+          "avg_power": 169,
+          "max_power": 319,
+          "avg_hr": 119,
+          "max_hr": 136,
+          "avg_cadence": 71.07789,
+          "zone": 2,
+          "training_load": 82.65979,
+          "decoupling": 0.86247444
         }
       ]
     }
