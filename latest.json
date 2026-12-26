@@ -64,13 +64,13 @@
     "quick_stats": {
       "total_training_hours": 4.46,
       "total_training_formatted": "4h27m",
-      "total_activities": 11,
+      "total_activities": 12,
       "total_tss": 144
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-26T10:35:32.574605",
+    "last_updated": "2026-12-26T16:39:01.435333",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.111"
@@ -170,7 +170,7 @@
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
     "total_duration_decimal_hours": 4.46,
-    "total_activities": 11,
+    "total_activities": 12,
     "by_activity_type": {
       "Ride": {
         "duration_decimal_hours": 4.46,
@@ -186,7 +186,7 @@
       },
       "Unknown": {
         "duration_decimal_hours": 0.0,
-        "count": 9,
+        "count": 10,
         "tss": 0,
         "distance_km": 0.0,
         "display": {
@@ -200,10 +200,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 79.37,
-      "atl": 86.84,
-      "tsb": -7.47,
-      "ramp_rate": 2.05,
+      "ctl": 78.65,
+      "atl": 82.72,
+      "tsb": -4.07,
+      "ramp_rate": 1.32,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -269,7 +269,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 1754,
+      "steps": 3754,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -435,12 +435,12 @@
             "pct_change": -11.0
           },
           "3600s": {
-            "current_watts": 232,
+            "current_watts": 234,
             "previous_watts": 261,
-            "pct_change": -11.1
+            "pct_change": -10.3
           }
         },
-        "rotation_index": -30.8,
+        "rotation_index": -31.2,
         "note": "Compares MMP at 5 anchor durations (5s neuromuscular, 60s anaerobic, 300s MAP, 1200s threshold, 3600s endurance) across two 28d windows. rotation_index = mean(5s,60s pct_change) - mean(1200s,3600s pct_change). Positive = sprint-biased gains, negative = endurance-biased. 300s excluded from rotation (transitional). Null when either window has fewer than 3 valid anchor durations."
       },
       "hr_curve_delta": {
@@ -651,12 +651,12 @@
     "p_max": 1258,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-26T10:35:32.573580",
+    "calculation_timestamp": "2026-12-26T16:39:01.434450",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 11,
-      "activities_28d": 38,
+      "activities_7d": 12,
+      "activities_28d": 39,
       "planned_workouts_7d": 6,
       "ftp_history_days": {
         "indoor": 240,
@@ -665,6 +665,56 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "21471996646",
+      "date": "2026-12-26T10:57:24",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "21470607912",
       "date": "2026-12-26T10:21:11",
@@ -3052,7 +3102,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 1754,
+      "steps": 3754,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3297,7 +3347,7 @@
     "total_training_hours": 4.46,
     "total_training_formatted": "4h27m",
     "total_tss": 144,
-    "activities_count": 11,
+    "activities_count": 12,
     "avg_hrv": 76.9,
     "avg_resting_hr": 50.3
   },
