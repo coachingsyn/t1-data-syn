@@ -64,13 +64,13 @@
     "quick_stats": {
       "total_training_hours": 2.51,
       "total_training_formatted": "2h30m",
-      "total_activities": 10,
+      "total_activities": 11,
       "total_tss": 83
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-27T16:56:19.724029",
+    "last_updated": "2026-12-27T21:12:01.013320",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.111"
@@ -170,7 +170,7 @@
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
     "total_duration_decimal_hours": 2.51,
-    "total_activities": 10,
+    "total_activities": 11,
     "by_activity_type": {
       "Ride": {
         "duration_decimal_hours": 2.51,
@@ -186,7 +186,7 @@
       },
       "Unknown": {
         "duration_decimal_hours": 0.0,
-        "count": 9,
+        "count": 10,
         "tss": 0,
         "distance_km": 0.0,
         "display": {
@@ -200,11 +200,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 76.79,
-      "atl": 71.71,
-      "tsb": 5.08,
-      "ramp_rate": 1.29,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 81.5,
+      "atl": 98.33,
+      "tsb": -16.83,
+      "ramp_rate": 3.15,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 304.5,
@@ -269,7 +269,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 11975,
+      "steps": 13026,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -650,12 +650,12 @@
     "p_max": 1258,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-27T16:56:19.723157",
+    "calculation_timestamp": "2026-12-27T21:12:01.012113",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 10,
-      "activities_28d": 36,
+      "activities_7d": 11,
+      "activities_28d": 37,
       "planned_workouts_7d": 7,
       "ftp_history_days": {
         "indoor": 241,
@@ -664,6 +664,56 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "21488353849",
+      "date": "2026-12-27T15:37:02",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "21471996646",
       "date": "2026-12-26T10:57:24",
@@ -2951,7 +3001,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 11975,
+      "steps": 13026,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3198,7 +3248,7 @@
     "total_training_hours": 2.51,
     "total_training_formatted": "2h30m",
     "total_tss": 83,
-    "activities_count": 10,
+    "activities_count": 11,
     "avg_hrv": 75.6,
     "avg_resting_hr": 50.3
   },
