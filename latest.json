@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-27T10:08:01.944595",
+    "last_updated": "2026-12-27T16:56:19.724029",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.111"
@@ -269,7 +269,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 137,
+      "steps": 11975,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -610,13 +610,13 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 28.92,
-          "hard_sessions_planned": 0,
+          "planned_tss_delta": 68.85,
+          "hard_sessions_planned": 1,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 0,
+          "current_week_hard_days_total": 1,
           "race_proximity": null,
           "next_week_load": 30.69,
-          "plan_coverage_current_week": 0.11,
+          "plan_coverage_current_week": 0.22,
           "plan_coverage_next_week": 0.67
         },
         "data_quality": "good",
@@ -650,13 +650,13 @@
     "p_max": 1258,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-27T10:08:01.943725",
+    "calculation_timestamp": "2026-12-27T16:56:19.723157",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 10,
       "activities_28d": 36,
-      "planned_workouts_7d": 6,
+      "planned_workouts_7d": 7,
       "ftp_history_days": {
         "indoor": 241,
         "outdoor": 0
@@ -2951,7 +2951,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 137,
+      "steps": 11975,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2975,6 +2975,20 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": "-2h 65%"
+    },
+    {
+      "id": 174277773,
+      "date": "2026-12-27",
+      "name": "MFO2,5h",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 116,
+      "duration_hours": 2.67,
+      "duration_formatted": "2h40m",
+      "workout_summary": "10m @169W | 6\u00d720m @195W / 5m rec",
+      "has_terrain": false,
+      "indoor": true,
+      "description": "-10m 59%\n\n6x\n- 20m 68%\n- 5m 59%"
     },
     {
       "id": 168807150,
@@ -3173,9 +3187,9 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 16,
-    "success": 13,
-    "patternA": 13,
+    "attempted": 17,
+    "success": 14,
+    "patternA": 14,
     "patternB": 0,
     "bail_no_workout_doc": 0,
     "bail_no_match": 3
