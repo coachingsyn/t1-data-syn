@@ -64,13 +64,13 @@
     "quick_stats": {
       "total_training_hours": 2.22,
       "total_training_formatted": "2h13m",
-      "total_activities": 12,
+      "total_activities": 13,
       "total_tss": 145
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-31T11:32:33.865720",
+    "last_updated": "2026-12-31T18:59:24.705613",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.111"
@@ -170,7 +170,7 @@
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
     "total_duration_decimal_hours": 2.22,
-    "total_activities": 12,
+    "total_activities": 13,
     "by_activity_type": {
       "Ride": {
         "duration_decimal_hours": 2.22,
@@ -186,7 +186,7 @@
       },
       "Unknown": {
         "duration_decimal_hours": 0.0,
-        "count": 11,
+        "count": 12,
         "tss": 0,
         "distance_km": 0.0,
         "display": {
@@ -200,10 +200,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 83.85,
-      "atl": 107.67,
-      "tsb": -23.82,
-      "ramp_rate": 4.5,
+      "ctl": 84.93,
+      "atl": 113.79,
+      "tsb": -28.86,
+      "ramp_rate": 5.58,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -211,7 +211,7 @@
       "w_prime": 25882,
       "w_prime_kj": 25.9,
       "p_max": 1258,
-      "vo2max": null,
+      "vo2max": 58.0,
       "sports": {
         "cycling": {
           "lthr": 178,
@@ -269,7 +269,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2607,
+      "steps": 15463,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -649,13 +649,13 @@
     "w_prime_kj": 25.9,
     "p_max": 1258,
     "power_model_source": "wellness.sportInfo",
-    "vo2max": null,
-    "calculation_timestamp": "2026-12-31T11:32:33.864510",
+    "vo2max": 58.0,
+    "calculation_timestamp": "2026-12-31T18:59:24.703377",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 12,
-      "activities_28d": 43,
+      "activities_7d": 13,
+      "activities_28d": 44,
       "planned_workouts_7d": 7,
       "ftp_history_days": {
         "indoor": 245,
@@ -664,6 +664,56 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "21536430230",
+      "date": "2026-12-31T16:26:56",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "21531357561",
       "date": "2026-12-31T08:45:11",
@@ -3430,7 +3480,7 @@
       "sleep_score": 69.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
-      "vo2max": null,
+      "vo2max": 58.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -3447,7 +3497,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2607,
+      "steps": 15463,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3732,7 +3782,7 @@
     "total_training_hours": 2.22,
     "total_training_formatted": "2h13m",
     "total_tss": 145,
-    "activities_count": 12,
+    "activities_count": 13,
     "avg_hrv": 83.7,
     "avg_resting_hr": 48.1
   },
